@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Experiment 15</title>
+    <style>
+        body {
+            text-align: center;
+            align-items: center;
+            font-weight: 600;
+            font-size: 23px;
+            color: rgb(247, 247, 247);
+            background-color: rgb(51, 51, 109);
+        }
+
+        .container1 {
+            background-color: rgb(233, 245, 248);
+            border-radius: 10px;
+            width: 1500px;
+            height: auto;
+            padding: 65px;
+            padding-top: 12px;
+            line-height: 1.1;
+            margin-top: 10px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+        }
+        .img {
+            height: 300px;
+            margin: 18px;
+            transition: all 0.3s ease;
+        }
+
+        .img:hover {
+
+            transform: scale(1.05);
+            background-color: rgb(121, 188, 226);
+            box-shadow: 9px 9px 9px rgb(0, 0, 0);
+
+        }
+        .img:active{
+            background-color: black;
+            color: rgb(105, 179, 243);
+        }
+        h1 {
+            color: black;
+        }
+
+        h2 {
+            font-size: 25px;
+            margin-top: 0px;
+            margin-bottom: 3px;
+        }
+
+        hr {
+            margin-bottom: 15px;
+        }
+
+        .img {
+            margin-top: 15px;
+            background-color: white;
+            width: 290px;
+            border-radius: 20px;
+            padding: 12px;
+            padding-top: 20px;
+            color: rgb(241, 238, 238);
+         
+        }
+
+        a {
+            text-decoration: none;
+            color: rgb(19, 1, 1);
+        }
+    </style>
+</head>
+
+<body>
+    <center>
+        <h1>Experiment 15</h1>
+        <hr>
+        <h2>Welcome To The Music World</h2>
+        <hr>
+        <div class="container1">
+          
+
+            <div class="container">
+
+               <div class="img">
+                    <a href="https://en.wikipedia.org/wiki/Jubin_Nautiyal" target="_blank">
+                        <img class="image" src="bhajani.png" alt="bhajani" height="250px" width="250px">
+                       <audio controls>
+                        <source src="bhajan.mp3" type="audio/mp3">
+                       </audio> <p> Jubin Nautiyal</p>
+                    </a>
+                </div>
+
+                <div class="img">
+                    <a href="https://en.wikipedia.org/wiki/A._R._Rahman" target="_blank">
+                        <img class="image" src="AR.jpg" alt="AR" height="250px" width="250px">
+                        <audio controls>
+                        <source src="khwaja.mp3" type="audio/mp3">
+                       </audio> <p>A. R. Rahman</p>
+                    </a>
+                </div>
+
+                <div class="img">
+                    <a href="https://en.wikipedia.org/wiki/Arijit_Singh" target="_blank">
+                        <img class="image" src="Arjit.webp" alt="Arjit" height="250px" width="250px">
+                        <audio controls>
+                        <source src="Laal Ishq.mp3" type="audio/mp3">
+                       </audio><p>Arijit Singh</p>
+                    </a>
+                </div>
+
+                <div class="img">
+                    <a href="https://en.wikipedia.org/wiki/Atif_Aslam" target="_blank">
+                        <img class="image" src="atifi.webp" alt="Atif aslam" height="250px" width="250px">
+                        <audio controls>
+                        <source src="Dil Diyan Gallan Ringtone Female Download Pagalworld - MobCup.Com.Co.mp3" type="audio/mp3">
+                       </audio><p>Atif Aslam</p>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </center>
+</body>
+
+</html>
